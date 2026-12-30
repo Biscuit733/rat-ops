@@ -47,3 +47,8 @@ Src 里面写的其实就是普通的 Vue 网页。
 
 区别在于，有了 Electron，你的网页可以读取电脑硬盘、修改文件。
 
+## 品牌标志
+
+<img src="docs/brand/biscuit-smile.svg" width="40" height="40" alt="Biscuit Lab 笑脸饼干">
+
+本项目统一使用 Biscuit Lab 的 [C 款「笑脸饼干」](docs/brand/biscuit-smile.svg) 作为品牌标志，保留项目名称。
